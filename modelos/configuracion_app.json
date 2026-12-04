@@ -1,0 +1,118 @@
+{
+  "variante": "A · Completo",
+  "politica": "por finalidad",
+  "umbral_global": 0.0431736521422863,
+  "umbrales_por_finalidad": {
+    "1": 0.026451433077454567,
+    "31": 0.0766289234161377,
+    "32": 0.11791431158781052
+  },
+  "finalidades": {
+    "1": "Compra",
+    "31": "Refinanciación",
+    "32": "Refin. con disposición"
+  },
+  "variables": {
+    "numericas": [
+      "dti_num",
+      "combined_loan_to_value_ratio",
+      "tract_to_msa_income_percentage",
+      "tract_owner_occupied_units",
+      "ffiec_msa_md_median_family_income",
+      "tract_one_to_four_family_homes",
+      "tract_population",
+      "tract_median_age_of_housing_units",
+      "intro_rate_period",
+      "ratio_prestamo_ingresos"
+    ],
+    "dinero": [
+      "income",
+      "loan_amount",
+      "property_value"
+    ],
+    "categoricas": [
+      "dti_tramo",
+      "loan_purpose",
+      "aus_1",
+      "loan_type",
+      "co_applicant_credit_score_type",
+      "applicant_credit_score_type",
+      "submission_of_application",
+      "state_code",
+      "ltv_tramo"
+    ],
+    "alta_cardinalidad": [
+      "lei",
+      "county_code"
+    ],
+    "entrada": [
+      "dti_num",
+      "combined_loan_to_value_ratio",
+      "tract_to_msa_income_percentage",
+      "tract_owner_occupied_units",
+      "ffiec_msa_md_median_family_income",
+      "tract_one_to_four_family_homes",
+      "tract_population",
+      "tract_median_age_of_housing_units",
+      "intro_rate_period",
+      "ratio_prestamo_ingresos",
+      "income",
+      "loan_amount",
+      "property_value",
+      "dti_tramo",
+      "loan_purpose",
+      "aus_1",
+      "loan_type",
+      "co_applicant_credit_score_type",
+      "applicant_credit_score_type",
+      "submission_of_application",
+      "state_code",
+      "ltv_tramo",
+      "lei",
+      "county_code"
+    ],
+    "categoricas_originales": [
+      "dti_tramo",
+      "loan_purpose",
+      "aus_1",
+      "loan_type",
+      "co_applicant_credit_score_type",
+      "applicant_credit_score_type",
+      "submission_of_application",
+      "state_code",
+      "lei",
+      "county_code"
+    ]
+  },
+  "recall_objetivo": 0.95,
+  "metricas_test": {
+    "global": {
+      "variante": "A · Completo",
+      "política": "global",
+      "auc_pr": 0.7379,
+      "pct_via_rapida": 0.3988,
+      "recall_global": 0.9479,
+      "recall_Compra": 0.8746,
+      "recall_Refinanciación": 0.9729,
+      "recall_Refin. con disposición": 0.9961,
+      "recall_minimo": 0.8746,
+      "oportunidad_negra": 0.5412,
+      "oportunidad_hispana": 0.7786,
+      "oportunidad_>74": 0.7288
+    },
+    "por finalidad": {
+      "variante": "A · Completo",
+      "política": "por finalidad",
+      "auc_pr": 0.7379,
+      "pct_via_rapida": 0.3507,
+      "recall_global": 0.9411,
+      "recall_Compra": 0.9467,
+      "recall_Refinanciación": 0.9221,
+      "recall_Refin. con disposición": 0.9455,
+      "recall_minimo": 0.9221,
+      "oportunidad_negra": 0.5126,
+      "oportunidad_hispana": 0.6388,
+      "oportunidad_>74": 1.0302
+    }
+  }
+}
