@@ -1,0 +1,8 @@
+# Python 3.13.18 (elige esta versión al publicar la aplicación)
+streamlit==1.68.0
+scikit-learn==1.6.1
+xgboost==3.4.1
+numpy==2.4.6
+pandas==2.2.3
+joblib==1.6.0
+altair==6.3.0
